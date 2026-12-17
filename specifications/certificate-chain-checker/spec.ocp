@@ -101,8 +101,8 @@ The following are outside the scope of this document:
   whether the `ueid` claim of an Entity Attestation Token matches the UEID in a certificate.
 - Determination of certificate revocation status.
 - Checks that involve more than one certificate chain, such as a comparison of the certificate
-  chains in the certificate slots of a device. The checker evaluates one certificate chain at a
-  time.
+  chains in the certificate chain slots of a device. The checker evaluates one certificate chain
+  at a time.
 - The individual rules that the checker evaluates. Each rule is traceable to a clause of a reference
   specification, and the rules are to be specified separately once these high-level requirements are
   agreed upon and approved.
@@ -196,7 +196,7 @@ checker, and state how the checker treats each item that they add when the user 
 | Reference specifications | The reference specifications to apply, and one or more versions of each.                                   | Not inferred. Only the specifications that are always applied are applied. |
 | Certificate model        | The SPDM certificate model of the chain: DeviceCert, AliasCert, or GenericCert.                            | Inferred.                                                                  |
 | SPDM role                | Whether the chain belongs to an SPDM Requester or an SPDM Responder.                                       | Rules that depend on it are not evaluated.                                 |
-| Certificate slot         | The SPDM certificate slot that holds the chain.                                                            | Rules that depend on it are not evaluated.                                 |
+| Certificate chain slot   | The SPDM certificate chain slot that holds the chain.                                                      | Rules that depend on it are not evaluated.                                 |
 | Hash algorithm           | The hash algorithm of the `RootHash` field in the SPDM certificate chain format.                           | Inferred.                                                                  |
 | Chain extent             | Whether the chain is complete and ends in a leaf certificate, or is partial and ends in a CA certificate.  | The chain is treated as complete.                                          |
 | Device Certificate CA    | Which certificate in the chain is the Device Certificate CA of the SPDM AliasCert model.                   | Inferred.                                                                  |
